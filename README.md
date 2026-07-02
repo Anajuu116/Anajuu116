@@ -1,10 +1,10 @@
 # Olá! 
 
-Me chamo Ana Júlia e sou uma profissional em transição para a área de Tecnologia, com foco em **Qualidade de Software (QA)** e conhecimentos em **Desenvolvimento Front-end**.
+Me chamo **Ana Júlia** e estou em transição para a área de Tecnologia, com foco em **Qualidade de Software (QA)** e conhecimentos em **Desenvolvimento Front-end**.
 
-Minha formação em Biomedicina desenvolveu habilidades como atenção aos detalhes, organização, análise crítica e rigor na documentação, competências essas que aplico na construção da minha carreira em tecnologia.
+Minha formação em Biomedicina desenvolveu habilidades como atenção aos detalhes, organização, análise crítica e rigor na documentação, competências que hoje aplico na construção da minha carreira em tecnologia.
 
-Gosto de entender o funcionamento das coisas, identificando possíveis melhorias e transformando a observação em solução.
+Gosto de entender o funcionamento das coisas, identificando oportunidades de melhoria e transformando a observação em solução.
 
 ---
 
@@ -40,13 +40,13 @@ Gosto de entender o funcionamento das coisas, identificando possíveis melhorias
 
 ## Projetos em destaque
 
-### Projeto de Teste Manual em E-commerce
+### [Projeto de Teste Manual em E-commerce] (https://github.com/Anajuu116/qa_test_ecommerce.git)
 
 Projeto de QA Manual com elaboração de casos de teste, documentação de bugs e validação da funcionalidade de carrinho de compras em diferentes navegadores.
 
-### Sistema de Eventos
+### [Sistema de Eventos] (https://github.com/Anajuu116/eventos.git)
 
-Aplicação desenvolvida em Angular durante curso realizado na instituição SENAI, voltada ao gerenciamento de eventos e desenvolvida em equipe.
+Aplicação desenvolvida em Angular durante curso de Front-end realizado pelo SENAI, em equipe, voltada para a elaboração de um site de eventos.
 
 ---
 
@@ -56,7 +56,11 @@ Aplicação desenvolvida em Angular durante curso realizado na instituição SEN
 - Desenvolvimento Front-end
 - Git e GitHub
 
-> Em breve: SQL, testes de API e automação de testes.
+ ## Próximos passos:
+ 
+ - SQL
+ - Testes de API
+ - Automação de testes
 
 ---
 
@@ -68,5 +72,5 @@ Além da tecnologia, gosto de tocar piano e ler, acredito que aprender algo novo
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/anajulianeiva/
+- LinkedIn: [Ana Júlia Neiva] ([https://www.linkedin.com/in/anajulianeiva/)
 - E-mail: anajuneiva@gmail.com
