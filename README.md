@@ -40,11 +40,11 @@ Gosto de entender o funcionamento das coisas, identificando oportunidades de mel
 
 ## Projetos em destaque
 
-### [Projeto de Teste Manual em E-commerce] (https://github.com/Anajuu116/qa_test_ecommerce.git)
+### [Projeto de Teste Manual em E-commerce](https://github.com/Anajuu116/qa_test_ecommerce.git)
 
 Projeto de QA Manual com elaboração de casos de teste, documentação de bugs e validação da funcionalidade de carrinho de compras em diferentes navegadores.
 
-### [Sistema de Eventos] (https://github.com/Anajuu116/eventos.git)
+### [Sistema de Eventos](https://github.com/Anajuu116/eventos.git)
 
 Aplicação desenvolvida em Angular durante curso de Front-end realizado pelo SENAI, em equipe, voltada para a elaboração de um site de eventos.
 
