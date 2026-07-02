@@ -72,5 +72,5 @@ Além da tecnologia, gosto de tocar piano e ler, acredito que aprender algo novo
 
 ## Contato
 
-- LinkedIn: [Ana Júlia Neiva] ([https://www.linkedin.com/in/anajulianeiva/)
+- LinkedIn: [Ana Júlia Neiva]([https://www.linkedin.com/in/anajulianeiva/)
 - E-mail: anajuneiva@gmail.com
