@@ -27,7 +27,6 @@ Gosto de entender o funcionamento das coisas, identificando oportunidades de mel
 ### Desenvolvimento Front-end
 - HTML
 - CSS
-- JavaScript
 - TypeScript
 - Angular
   
@@ -53,7 +52,7 @@ Aplicação desenvolvida em Angular durante curso de Front-end realizado pelo SE
 ## Atualmente estudando
 
 - Boas práticas de Qualidade de Software
-- Desenvolvimento Front-end
+- Desenvolvimento Front e Back-end 
 - Git e GitHub
 
  ## Próximos passos:
