@@ -1,6 +1,6 @@
 # Olá! 
 
-Me chamo **Ana Júlia** e estou em transição para a área de Tecnologia, com foco em **Qualidade de Software (QA)** e conhecimentos em **Desenvolvimento Front-end**.
+Me chamo **Ana Júlia** e estou em transição para a área de Tecnologia, com foco em **Qualidade de Software (QA)** e conhecimentos em **Desenvolvimento Front e Back-End**.
 
 Minha formação em Biomedicina desenvolveu habilidades como atenção aos detalhes, organização, análise crítica e rigor na documentação, competências que hoje aplico na construção da minha carreira em tecnologia.
 
@@ -10,7 +10,7 @@ Gosto de entender o funcionamento das coisas, identificando oportunidades de mel
 
 ## Atualmente
 
-- Construindo meu portfólio em QA e Desenvolvimento Front-end.
+- Construindo meu portfólio em QA e Desenvolvimento Front e Back-end.
 - Aprofundando meus conhecimentos em desenvolvimento web e qualidade de software.
 - Buscando minha primeira oportunidade na área de Tecnologia.
 
@@ -74,4 +74,4 @@ Inglês fluente.
 ## Contato
 
 - LinkedIn: [Ana Júlia Neiva](https://www.linkedin.com/in/anajulianeiva/)
-- E-mail: anajuneiva@gmail.com
+- E-mail: anajulia.neiva07@gmail.com
